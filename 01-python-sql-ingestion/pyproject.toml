@@ -1,0 +1,12 @@
+[project]
+name = "01-python-sql-ingestion"
+version = "0.1.0"
+description = "Local-first NYC Taxi data ingestion, analytical SQL, API ingestion, and raw data checks with Python and DuckDB."
+readme = "README.md"
+authors = [
+    { name = "raytrin", email = "159145067+raytrin@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "duckdb>=2.0.1",
+]

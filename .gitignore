@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local data artifacts
+data/
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+*.parquet
+
+# Notebooks, IDE and macOS
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
